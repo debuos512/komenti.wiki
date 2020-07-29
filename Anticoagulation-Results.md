@@ -9,7 +9,9 @@ The method of characterising patients is given [in this guide](https://github.co
 Overall counts:
 
 Patients: 822
+
 Patients with AF: 115
+
 Patients with AF and no positive mention of anti-coagulation drug: 39
 
 ### Manual validation
