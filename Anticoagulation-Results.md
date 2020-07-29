@@ -4,9 +4,7 @@ The method of characterising patients is given [in this guide](https://github.co
 
 ## Results
 
-### Counts
-
-Overall counts:
+### Overall Counts
 
 Patients: 822
 
