@@ -1,6 +1,6 @@
 ## Methods
 
-The method of characterising patients is given [in this guide](https://github.com/reality/komenti_guide/blob/master/patients.md). However, this experiment was performed using an earlier prototype of the Komenti software.
+The method of characterising patients is given [in this guide](https://github.com/reality/komenti_guide/blob/master/patients.md). However, this experiment was performed using an earlier prototype of the Komenti software. Documents analysed came from the University Hospitals Birmingham NHS trust, and were previously identified as concerning patients with hypertrophic cardiomyopathy, collected on XXX. Manual validation was performed by a clinical expert in cardiology.
 
 ## Results
 
